@@ -1,0 +1,86 @@
+
+.leaderboard {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    color: #ffffff;
+}
+
+.leaderboard h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #f8fafc;
+}
+
+.leaderboard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.leaderboard-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 18px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.leaderboard-item:hover {
+    background: #273449;
+    transform: translateY(-2px);
+}
+
+.rank {
+    min-width: 35px;
+    font-weight: bold;
+    color: #facc15;
+}
+
+.player-name {
+    flex: 1;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.player-points {
+    font-weight: bold;
+    color: #4ade80;
+    white-space: nowrap;
+}
+
+.leaderboard > p {
+    text-align: center;
+    color: #94a3b8;
+    padding: 20px 0;
+}
+
+@media (max-width: 480px) {
+    .leaderboard {
+        width: 95%;
+        padding: 16px;
+    }
+
+    .leaderboard h2 {
+        font-size: 22px;
+    }
+
+    .leaderboard-item {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .player-name,
+    .player-points {
+        font-size: 14px;
+    }
+}

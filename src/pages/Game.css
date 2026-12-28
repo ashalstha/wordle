@@ -1,0 +1,434 @@
+
+/* =====================================
+   GAME PAGE
+===================================== */
+
+.game-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 25px 15px 50px;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+/* =====================================
+   BACK BUTTON
+===================================== */
+
+.back-btn {
+    padding: 10px 18px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #1e293b;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.back-btn:hover {
+    background: #334155;
+}
+
+/* =====================================
+   GAME CONTAINER
+===================================== */
+
+.game-container {
+    width: 100%;
+    max-width: 550px;
+    margin: 15px auto 0;
+    text-align: center;
+}
+
+/* =====================================
+   PLAYER NAME
+===================================== */
+
+.player-greeting {
+    margin-bottom: 8px;
+    color: #94a3b8;
+    font-size: 17px;
+}
+
+.player-greeting strong {
+    color: #38bdf8;
+}
+
+/* =====================================
+   GAME TITLE
+===================================== */
+
+.game-title {
+    margin: 10px 0;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #f8fafc;
+}
+
+.game-instruction {
+    margin-bottom: 25px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* =====================================
+   GAME BOARD
+===================================== */
+
+.game-board {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 20px auto;
+}
+
+.tries-box {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* =====================================
+   LETTER BOXES
+===================================== */
+
+.letter-box {
+    width: 58px;
+    height: 58px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+
+    border: 2px solid #475569;
+    border-radius: 6px;
+
+    background: #1e293b;
+    color: white;
+
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+
+    caret-color: transparent;
+    outline: none;
+
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.letter-box:focus {
+    border-color: #38bdf8;
+}
+
+.letter-box:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+/* =====================================
+   WORDLE COLORS
+===================================== */
+
+.letter-box.green,
+.key.green {
+    background: #538d4e;
+    border-color: #538d4e;
+    color: white;
+}
+
+.letter-box.yellow,
+.key.yellow {
+    background: #b59f3b;
+    border-color: #b59f3b;
+    color: white;
+}
+
+.letter-box.gray,
+.key.gray {
+    background: #3a3a3c;
+    border-color: #3a3a3c;
+    color: white;
+}
+
+/* =====================================
+   ERROR MESSAGE
+===================================== */
+
+.error-message {
+    margin: 15px 0;
+    color: #f87171;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.submit-btn,
+.play-again-btn {
+    padding: 13px 28px;
+    margin: 15px 0;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #2563eb;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-btn:hover,
+.play-again-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   RESULT MESSAGE
+===================================== */
+
+.result-message {
+    margin: 25px auto 10px;
+    padding: 20px;
+
+    border: 1px solid #334155;
+    border-radius: 10px;
+
+    background: #1e293b;
+}
+
+.result-message h2 {
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.result-message p {
+    margin: 8px 0;
+    color: #cbd5e1;
+}
+
+.win-message h2 {
+    color: #4ade80;
+}
+
+.loss-message h2 {
+    color: #f87171;
+}
+
+/* =====================================
+   WIN POINTS DISPLAY
+===================================== */
+
+.earned-points {
+    color: #4ade80;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 15px 0;
+    animation: pointsPop 0.5s ease;
+}
+
+/* =====================================
+   LOSS POINTS DISPLAY
+===================================== */
+
+.lost-points {
+    color: #f87171;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+/* =====================================
+   POINTS ANIMATION
+===================================== */
+
+@keyframes pointsPop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* =====================================
+   KEYBOARD
+===================================== */
+
+.keyboard {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.keyboard-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.key {
+    flex: 1;
+    max-width: 42px;
+    height: 52px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #64748b;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.key:hover:not(:disabled) {
+    background: #94a3b8;
+}
+
+.key:disabled {
+    cursor: default;
+}
+
+.key.special-key {
+    flex: 1.6;
+    max-width: 65px;
+    background: #334155;
+    font-size: 11px;
+}
+
+.key.special-key:hover:not(:disabled) {
+    background: #475569;
+}
+
+/* =====================================
+   POINTS GUIDE
+===================================== */
+
+.points-guide {
+    margin: 35px auto 0;
+    padding: 20px;
+
+    max-width: 350px;
+
+    border: 1px solid #334155;
+    border-radius: 10px;
+
+    background: #1e293b;
+}
+
+.points-guide h3 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+    font-size: 17px;
+}
+
+.points-guide p {
+    margin: 7px 0;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 500px) {
+
+    .game-page {
+        padding: 15px 10px 35px;
+    }
+
+    .game-title {
+        font-size: 34px;
+    }
+
+    .letter-box {
+        width: 52px;
+        height: 52px;
+        font-size: 24px;
+    }
+
+    .tries-box {
+        gap: 6px;
+    }
+
+    .keyboard {
+        gap: 7px;
+    }
+
+    .keyboard-row {
+        gap: 4px;
+    }
+
+    .key {
+        height: 46px;
+        font-size: 13px;
+    }
+
+    .key.special-key {
+        font-size: 9px;
+    }
+
+    .earned-points,
+    .lost-points {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .letter-box {
+        width: 45px;
+        height: 45px;
+        font-size: 21px;
+    }
+
+    .tries-box {
+        gap: 5px;
+    }
+
+    .key {
+        height: 42px;
+        font-size: 11px;
+    }
+}
+.wordle-logo {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 0 auto 15px;
+    object-fit: contain;
+}

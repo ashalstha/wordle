@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #202329;
+    color: rgb(9, 255, 0);
+    width: 100% ;
+}
+
+.container h1 {
+    font-size: 25px;
+    color: rgb(0, 255, 0);
+}
+

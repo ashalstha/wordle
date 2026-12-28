@@ -1,0 +1,36 @@
+.hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #a0a0a0;
+}
+
+.play-btn {
+    padding: 14px 40px;
+    border: none;
+    border-radius: 8px;
+    background-color: #538d4e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.play-btn:hover {
+    background-color: #416f3d;
+}
